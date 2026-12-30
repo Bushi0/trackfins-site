@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trackfins.ru/sitemap.xml
